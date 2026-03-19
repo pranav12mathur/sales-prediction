@@ -1,0 +1,13 @@
+Order Date,Region,Category,Sub-Category,Sales,Profit
+2023-01-01,West,Technology,Phones,200,30
+2023-01-02,East,Technology,Laptops,500,80
+2023-01-03,South,Furniture,Chairs,150,20
+2023-01-04,North,Office Supplies,Binders,100,10
+2023-02-01,West,Technology,Accessories,250,40
+2023-02-05,East,Furniture,Tables,300,50
+2023-02-10,South,Office Supplies,Paper,120,15
+2023-03-01,North,Technology,Phones,400,60
+2023-03-05,West,Furniture,Chairs,180,25
+2023-03-10,East,Office Supplies,Storage,220,35
+2023-04-01,South,Technology,Laptops,600,90
+2023-04-07,North,Furniture,Tables,350,55
